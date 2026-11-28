@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2026-11-28T09:03:12Z",
+    "generated_utc": "2026-11-28T21:02:57Z",
     "observed_source": "BOM RMM \u2014 bom.gov.au",
     "forecast_source": "ECMWF IFS open data",
     "eof_source": "MJOcast ERA5 Wheeler-Hendon EOFs",
-    "model_init": "2026-11-28T00:00:00Z",
+    "model_init": "2026-11-28T12:00:00Z",
     "n_observed_days": 120,
     "n_forecast_days": 15
   },
@@ -414,135 +414,135 @@
     {
       "date": "2026-11-29",
       "step_hours": 24,
-      "rmm1": -1.7779,
-      "rmm2": -0.1828,
-      "amplitude": 1.7873,
+      "rmm1": -1.7913,
+      "rmm2": -0.083,
+      "amplitude": 1.7932,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-11-30",
       "step_hours": 48,
-      "rmm1": -2.0295,
-      "rmm2": -0.2614,
-      "amplitude": 2.0463,
+      "rmm1": -1.8494,
+      "rmm2": -0.1897,
+      "amplitude": 1.8591,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-01",
       "step_hours": 72,
-      "rmm1": -2.0069,
-      "rmm2": -0.5306,
-      "amplitude": 2.0759,
+      "rmm1": -1.9285,
+      "rmm2": -0.4854,
+      "amplitude": 1.9887,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-02",
       "step_hours": 96,
-      "rmm1": -2.0564,
-      "rmm2": -0.714,
-      "amplitude": 2.1768,
+      "rmm1": -1.9854,
+      "rmm2": -0.5986,
+      "amplitude": 2.0737,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-03",
       "step_hours": 120,
-      "rmm1": -1.9239,
-      "rmm2": -0.8129,
-      "amplitude": 2.0886,
+      "rmm1": -1.8613,
+      "rmm2": -0.6609,
+      "amplitude": 1.9752,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-04",
       "step_hours": 144,
-      "rmm1": -1.8211,
-      "rmm2": -0.7921,
-      "amplitude": 1.9859,
+      "rmm1": -1.6108,
+      "rmm2": -0.6176,
+      "amplitude": 1.7251,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-05",
       "step_hours": 168,
-      "rmm1": -1.5587,
-      "rmm2": -0.7666,
-      "amplitude": 1.737,
+      "rmm1": -1.3114,
+      "rmm2": -0.7731,
+      "amplitude": 1.5223,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-06",
       "step_hours": 192,
-      "rmm1": -0.9947,
-      "rmm2": -0.7325,
-      "amplitude": 1.2353,
+      "rmm1": -0.9157,
+      "rmm2": -0.7193,
+      "amplitude": 1.1644,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-07",
       "step_hours": 216,
-      "rmm1": -0.7895,
-      "rmm2": -0.5665,
-      "amplitude": 0.9717,
+      "rmm1": -0.8534,
+      "rmm2": -0.6852,
+      "amplitude": 1.0944,
       "phase": 1,
-      "phase_label": "weak"
+      "phase_label": "1"
     },
     {
       "date": "2026-12-08",
       "step_hours": 240,
-      "rmm1": -0.8481,
-      "rmm2": -0.603,
-      "amplitude": 1.0406,
+      "rmm1": -0.8946,
+      "rmm2": -0.7124,
+      "amplitude": 1.1436,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-09",
       "step_hours": 264,
-      "rmm1": -1.0979,
-      "rmm2": -0.5215,
-      "amplitude": 1.2155,
+      "rmm1": -0.8231,
+      "rmm2": -0.6451,
+      "amplitude": 1.0457,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2026-12-10",
       "step_hours": 288,
-      "rmm1": -1.1043,
-      "rmm2": -0.6762,
-      "amplitude": 1.2949,
-      "phase": 1,
-      "phase_label": "1"
+      "rmm1": -0.7254,
+      "rmm2": -0.767,
+      "amplitude": 1.0557,
+      "phase": 2,
+      "phase_label": "2"
     },
     {
       "date": "2026-12-11",
       "step_hours": 312,
-      "rmm1": -1.086,
-      "rmm2": -0.9752,
-      "amplitude": 1.4596,
-      "phase": 1,
-      "phase_label": "1"
+      "rmm1": -0.791,
+      "rmm2": -0.927,
+      "amplitude": 1.2186,
+      "phase": 2,
+      "phase_label": "2"
     },
     {
       "date": "2026-12-12",
       "step_hours": 336,
-      "rmm1": -1.1428,
-      "rmm2": -1.1034,
-      "amplitude": 1.5886,
-      "phase": 1,
-      "phase_label": "1"
+      "rmm1": -0.9784,
+      "rmm2": -1.048,
+      "amplitude": 1.4337,
+      "phase": 2,
+      "phase_label": "2"
     },
     {
       "date": "2026-12-13",
       "step_hours": 360,
-      "rmm1": -1.1256,
-      "rmm2": -1.0516,
-      "amplitude": 1.5404,
+      "rmm1": -1.1357,
+      "rmm2": -1.0684,
+      "amplitude": 1.5593,
       "phase": 1,
       "phase_label": "1"
     }
