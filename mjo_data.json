@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_utc": "2027-01-01T09:03:54Z",
+    "generated_utc": "2027-01-01T21:04:59Z",
     "observed_source": "BOM RMM \u2014 bom.gov.au",
     "forecast_source": "ECMWF IFS open data",
     "eof_source": "MJOcast ERA5 Wheeler-Hendon EOFs",
-    "model_init": "2027-01-01T00:00:00Z",
+    "model_init": "2027-01-01T12:00:00Z",
     "n_observed_days": 120,
     "n_forecast_days": 15,
     "pipeline_version": 2
@@ -433,135 +433,135 @@
     {
       "date": "2027-01-02",
       "step_hours": 24,
-      "rmm1": -0.5895,
-      "rmm2": -0.0327,
-      "amplitude": 0.5904,
+      "rmm1": -0.5841,
+      "rmm2": -0.0069,
+      "amplitude": 0.5842,
       "phase": 1,
       "phase_label": "weak"
     },
     {
       "date": "2027-01-03",
       "step_hours": 48,
-      "rmm1": -0.9073,
-      "rmm2": -0.0558,
-      "amplitude": 0.909,
+      "rmm1": -1.0112,
+      "rmm2": -0.0098,
+      "amplitude": 1.0113,
       "phase": 1,
-      "phase_label": "weak"
+      "phase_label": "1"
     },
     {
       "date": "2027-01-04",
       "step_hours": 72,
-      "rmm1": -1.1479,
-      "rmm2": 0.0079,
-      "amplitude": 1.148,
+      "rmm1": -1.1933,
+      "rmm2": 0.034,
+      "amplitude": 1.1938,
       "phase": 8,
       "phase_label": "8"
     },
     {
       "date": "2027-01-05",
       "step_hours": 96,
-      "rmm1": -1.0684,
-      "rmm2": -0.0274,
-      "amplitude": 1.0687,
+      "rmm1": -1.0219,
+      "rmm2": -0.0217,
+      "amplitude": 1.0221,
       "phase": 1,
       "phase_label": "1"
     },
     {
       "date": "2027-01-06",
       "step_hours": 120,
-      "rmm1": -0.9957,
-      "rmm2": -0.1271,
-      "amplitude": 1.0038,
+      "rmm1": -0.8901,
+      "rmm2": -0.238,
+      "amplitude": 0.9213,
       "phase": 1,
-      "phase_label": "1"
+      "phase_label": "weak"
     },
     {
       "date": "2027-01-07",
       "step_hours": 144,
-      "rmm1": -0.7823,
-      "rmm2": -0.6283,
-      "amplitude": 1.0034,
+      "rmm1": -0.6482,
+      "rmm2": -0.5766,
+      "amplitude": 0.8676,
       "phase": 1,
-      "phase_label": "1"
+      "phase_label": "weak"
     },
     {
       "date": "2027-01-08",
       "step_hours": 168,
-      "rmm1": -0.8179,
-      "rmm2": -0.9348,
-      "amplitude": 1.2421,
+      "rmm1": -0.7728,
+      "rmm2": -0.8807,
+      "amplitude": 1.1717,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-09",
       "step_hours": 192,
-      "rmm1": -0.9747,
-      "rmm2": -1.0325,
-      "amplitude": 1.4199,
-      "phase": 2,
-      "phase_label": "2"
+      "rmm1": -0.9608,
+      "rmm2": -0.8139,
+      "amplitude": 1.2592,
+      "phase": 1,
+      "phase_label": "1"
     },
     {
       "date": "2027-01-10",
       "step_hours": 216,
-      "rmm1": -0.8939,
-      "rmm2": -1.0393,
-      "amplitude": 1.3708,
-      "phase": 2,
-      "phase_label": "2"
+      "rmm1": -0.9397,
+      "rmm2": -0.9391,
+      "amplitude": 1.3286,
+      "phase": 1,
+      "phase_label": "1"
     },
     {
       "date": "2027-01-11",
       "step_hours": 240,
-      "rmm1": -0.7055,
-      "rmm2": -1.2857,
-      "amplitude": 1.4665,
+      "rmm1": -0.6578,
+      "rmm2": -1.1003,
+      "amplitude": 1.2819,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-12",
       "step_hours": 264,
-      "rmm1": -0.6953,
-      "rmm2": -1.5974,
-      "amplitude": 1.7421,
+      "rmm1": -0.6845,
+      "rmm2": -1.3152,
+      "amplitude": 1.4827,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-13",
       "step_hours": 288,
-      "rmm1": -0.7988,
-      "rmm2": -1.7383,
-      "amplitude": 1.9131,
+      "rmm1": -0.7634,
+      "rmm2": -1.284,
+      "amplitude": 1.4938,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-14",
       "step_hours": 312,
-      "rmm1": -0.7648,
-      "rmm2": -1.5109,
-      "amplitude": 1.6934,
+      "rmm1": -0.8443,
+      "rmm2": -1.2002,
+      "amplitude": 1.4675,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-15",
       "step_hours": 336,
-      "rmm1": -0.4962,
-      "rmm2": -0.9338,
-      "amplitude": 1.0575,
+      "rmm1": -0.7962,
+      "rmm2": -1.0147,
+      "amplitude": 1.2898,
       "phase": 2,
       "phase_label": "2"
     },
     {
       "date": "2027-01-16",
       "step_hours": 360,
-      "rmm1": -0.7387,
-      "rmm2": -0.7488,
-      "amplitude": 1.0518,
+      "rmm1": -0.8653,
+      "rmm2": -0.8885,
+      "amplitude": 1.2402,
       "phase": 2,
       "phase_label": "2"
     }
